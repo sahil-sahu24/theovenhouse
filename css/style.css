@@ -339,3 +339,148 @@ img.img-fallback{object-fit:contain!important;background:var(--cream-2);padding:
 @media (prefers-reduced-motion:reduce){.hero-logo::before,.hero-logo .ring,.hero-logo img{animation:none}}
 
 @media (max-width:767.98px){.hero .carousel-control-prev,.hero .carousel-control-next{display:none}}
+
+/* =========================================================
+   MOBILE POLISH (phones & small tablets)
+   ========================================================= */
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+
+@media (max-width:767.98px){
+  body{font-size:14.5px;line-height:1.7}
+  /* No sideways motion on phones – fixes horizontal scrollbar */
+  .reveal.left,.reveal.right{transform:translateY(30px)}
+  .reveal.in{transform:none}
+  .deco{display:none}
+
+  .section{padding:64px 0}
+  .section-sm{padding:48px 0}
+  .container{padding-left:18px;padding-right:18px}
+
+  /* Section titles */
+  .sec-title{margin-bottom:34px}
+  .sec-title .sub{font-size:1.9rem}
+  .sec-title h2{font-size:1.65rem;letter-spacing:1px}
+  .sec-title p{font-size:.9rem}
+  .ornament::before,.ornament::after{width:44px}
+
+  /* Buttons */
+  .btn-oven,.btn-outline-oven{padding:11px 22px;font-size:.76rem;letter-spacing:.8px}
+
+  /* Hero */
+  .hero{height:auto;min-height:100svh}
+  .hero .hero-content{padding:110px 18px 90px;position:relative;min-height:100svh}
+  .hero .carousel-item{min-height:100svh}
+  .hero-logo{width:150px;margin-bottom:10px}
+  .hero .hero-content .script{font-size:2.5rem}
+  .hero .hero-content h1{font-size:2rem;letter-spacing:2px}
+  .hero .hero-content p{font-size:.95rem;margin-bottom:26px}
+  .hero .hero-content .d-flex{gap:10px!important}
+  .hero-wave svg{height:40px}
+
+  /* Page header (inner pages) */
+  .page-header{padding:130px 0 60px}
+  .page-header .script{font-size:2rem}
+  .page-header h1{font-size:2rem}
+
+  /* Feature boxes – 2 per row, compact */
+  .row > [class*="col-"]:has(> .feature-box){flex:0 0 50%;max-width:50%;width:50%}
+  .feature-box{padding:22px 12px;border-radius:14px}
+  .feature-box .icon{width:58px;height:58px;font-size:1.45rem;margin-bottom:12px}
+  .feature-box h4{font-size:.98rem;margin-bottom:6px}
+  .feature-box p{font-size:.78rem;line-height:1.5;margin:0}
+  .feature-box:hover{transform:none}
+
+  /* About collage */
+  .about-imgs{padding:0 22px 22px 0;margin-bottom:10px}
+  .about-imgs .badge-exp{width:96px;height:96px;left:-6px;top:16px}
+  .about-imgs .badge-exp strong{font-size:1.6rem}
+  .about-imgs .badge-exp span{font-size:.6rem}
+  .signature{font-size:1.8rem}
+
+  /* Menu tabs – tidy 2-column grid */
+  .menu-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:28px}
+  .menu-tabs .nav-item{min-width:0}
+  .menu-tabs .nav-link{width:100%;justify-content:center;padding:9px 8px;font-size:.68rem;letter-spacing:.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .menu-tabs .nav-item:last-child:nth-child(odd){grid-column:1 / -1}
+
+  /* Menu items – compact horizontal rows */
+  .menu-item{flex-direction:row!important;text-align:left!important;gap:14px;padding:14px;margin-bottom:14px;align-items:flex-start}
+  .menu-item:hover{transform:none}
+  .menu-item img{width:68px;height:68px;border-width:3px}
+  .menu-item .top{justify-content:space-between;flex-wrap:nowrap;gap:8px}
+  .menu-item h5{font-size:1rem;white-space:normal}
+  .menu-item .dots{display:none}
+  .menu-item .price{font-size:1rem}
+  .menu-item p{font-size:.8rem;line-height:1.5}
+
+  /* Product cards */
+  .product-card .thumb{aspect-ratio:16/11}
+  .product-card .body{padding:20px}
+  .product-card h4{font-size:1.15rem}
+  .product-card .price{font-size:1.3rem}
+
+  /* Counters */
+  .counter-box{padding:12px 4px}
+  .counter-box i{font-size:2rem}
+  .counter-box .num{font-size:2.1rem}
+  .counter-box .label{font-size:.68rem;letter-spacing:1px}
+
+  /* Offer + countdown on one line */
+  .offer-wrap{border-radius:20px}
+  .offer-wrap .offer-img{min-height:220px}
+  .offer-wrap .big-price{font-size:2.5rem}
+  .countdown{gap:8px;flex-wrap:nowrap}
+  .countdown div{flex:1;min-width:0;padding:10px 4px;border-radius:10px}
+  .countdown b{font-size:1.35rem}
+  .countdown span{font-size:.58rem}
+
+  /* Testimonials */
+  .testi-card{padding:40px 20px 26px}
+  .testi-card p{font-size:.95rem}
+
+  /* Team – 2 per row */
+  .row > [class*="col-"]:has(> .team-card){flex:0 0 50%;max-width:50%;width:50%}
+  .team-card .photo{width:130px;height:130px;border-width:5px;margin-bottom:12px}
+  .team-card h4{font-size:1.02rem}
+  .team-card span{font-size:1.2rem}
+  .team-card p{font-size:.8rem}
+
+  /* Forms */
+  .form-card{padding:26px 18px;border-radius:18px}
+  .form-oven .form-control,.form-oven .form-select{padding:11px 14px;font-size:16px} /* 16px stops iOS zoom */
+
+  /* Contact boxes */
+  .contact-box{padding:26px 18px}
+
+  /* Gallery */
+  .gallery-filter{gap:6px}
+  .gallery-filter button{padding:7px 14px;font-size:.7rem}
+  .gallery-item{border-radius:10px}
+
+  /* FAQ */
+  .accordion-oven .accordion-button{padding:16px 18px;font-size:.92rem}
+
+  /* Footer – links & hours side by side */
+  .footer{padding-top:60px}
+  .footer .row{--bs-gutter-y:2.2rem}
+  .footer .row > div:nth-child(2){flex:0 0 40%;max-width:40%}
+  .footer .row > div:nth-child(3){flex:0 0 60%;max-width:60%}
+  .footer h5{font-size:1.08rem;margin-bottom:16px}
+  .footer .hours li{font-size:.8rem}
+  .footer .copy{margin-top:40px;text-align:center;justify-content:center!important}
+
+  /* Floating buttons smaller */
+  .wa-float{width:46px;height:46px;font-size:1.3rem;left:14px;bottom:14px}
+  .back-top{width:42px;height:42px;right:14px;bottom:14px}
+}
+@media (max-width:374.98px){
+  .feature-box h4{font-size:.9rem}
+  .menu-tabs .nav-link{font-size:.62rem}
+  .brand-text b{font-size:1.7rem}
+}
+@media (max-width:767.98px){
+  .gallery-item.tall{aspect-ratio:4/3}
+  .gallery-filter{display:grid;grid-template-columns:repeat(3,1fr)}
+  .gallery-filter button{padding:8px 6px}
+}
