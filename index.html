@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | The Oven House – Baked with Love</title>
+<meta name="description" content="The Oven House – a home bakery. Cakes, brownies, cookies & desserts baked with love, from our home to yours.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body data-whatsapp="">
+
+<div id="preloader"><img src="images/logo.png" alt="The Oven House"></div>
+
+<!-- Top bar -->
+<div class="topbar d-none d-lg-block">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="info">
+      <span><i class="bi bi-clock"></i>Orders open: Tue – Sun, 10am – 8pm</span>
+      <span><i class="bi bi-instagram"></i><a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener">@theovenhouse_</a></span>
+      <span><i class="bi bi-heart-fill"></i>100% Homemade &amp; Eggless options</span>
+    </div>
+    <div class="social">
+      <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-oven">
+  <div class="container">
+    <a class="navbar-brand brand-lockup" href="index.html"><img src="images/logo.png" alt="The Oven House logo" class="brand-badge"><span class="brand-text"><small>The</small><b>Oven House</b><em>Baked with Love</em></span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Menu"><i class="bi bi-list"></i></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html#order" class="btn-oven"><i class="bi bi-bag-heart"></i> Order Now</a>
+    </div>
+  </div>
+</nav>
+<!-- Add class="active" to the current page's nav-link -->
+
+<!-- ========== HERO SLIDER ========== -->
+<header class="hero">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="background-image:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1920&q=75')">
+        <div class="hero-content"><div>
+          <div class="hero-logo"><span class="ring"></span><img src="images/logo.png" alt="The Oven House logo"></div>
+          <span class="script">Baked with Love</span>
+          <h1 class="visually-hidden">The Oven House</h1>
+          <p>Soft, rich and freshly baked cakes, brownies and cookies, made in our home kitchen and delivered warm to yours.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <a href="menu.html" class="btn-oven"><i class="bi bi-journal-text"></i> View Menu</a>
+            <a href="contact.html#order" class="btn-outline-oven"><i class="bi bi-bag-heart"></i> Order Now</a>
+          </div>
+        </div></div>
+      </div>
+      <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=1920&q=75')">
+        <div class="hero-content"><div>
+          <span class="script">Made for Every Celebration</span>
+          <h1>Custom Cakes</h1>
+          <p>Birthdays, anniversaries, baby showers or just because. Tell us your dream cake and we will bake it to life.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <a href="contact.html#order" class="btn-oven"><i class="bi bi-cake2"></i> Design Your Cake</a>
+            <a href="gallery.html" class="btn-outline-oven"><i class="bi bi-images"></i> See Our Work</a>
+          </div>
+        </div></div>
+      </div>
+      <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=1920&q=75')">
+        <div class="hero-content"><div>
+          <span class="script">From Our Home to Yours</span>
+          <h1>Fresh Every Day</h1>
+          <p>Small batches, real butter, premium chocolate and no shortcuts. Just honest homemade goodness.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <a href="about.html" class="btn-oven"><i class="bi bi-heart"></i> Our Story</a>
+            <a href="menu.html" class="btn-outline-oven"><i class="bi bi-basket"></i> Explore Treats</a>
+          </div>
+        </div></div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+  </div>
+  <div class="hero-wave"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,80 480,0 720,30 C960,60 1200,10 1440,40 L1440,70 L0,70 Z"/></svg></div>
+</header>
+
+<!-- ========== FEATURES ========== -->
+<section class="position-relative" style="margin-top:-40px;z-index:5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-sm-6 reveal d-1">
+        <div class="feature-box"><div class="icon"><i class="bi bi-house-heart"></i></div><h4>100% Homemade</h4><p class="mb-0">Every treat is baked in our home kitchen in small, loving batches.</p></div>
+      </div>
+      <div class="col-lg-3 col-sm-6 reveal d-2">
+        <div class="feature-box"><div class="icon"><i class="bi bi-basket2"></i></div><h4>Fresh Ingredients</h4><p class="mb-0">Real butter, premium cocoa and fresh cream. Never any preservatives.</p></div>
+      </div>
+      <div class="col-lg-3 col-sm-6 reveal d-3">
+        <div class="feature-box"><div class="icon"><i class="bi bi-cake2"></i></div><h4>Custom Cakes</h4><p class="mb-0">Designs made just for your celebration, theme and flavour.</p></div>
+      </div>
+      <div class="col-lg-3 col-sm-6 reveal d-4">
+        <div class="feature-box"><div class="icon"><i class="bi bi-truck"></i></div><h4>Delivery &amp; Pickup</h4><p class="mb-0">Doorstep delivery or easy pickup, packed with care.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section overflow-hidden">
+  <i class="bi bi-heart deco" style="top:12%;right:6%"></i>
+  <i class="bi bi-cake deco" style="bottom:10%;left:3%;animation-delay:1.5s"></i>
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal left">
+        <div class="about-imgs">
+          <img class="img-main" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900&q=75" alt="Freshly baked goods on a table">
+          <img class="img-small" src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=75" alt="Chocolate brownies">
+          <div class="badge-exp"><strong>100%</strong><span>Homemade</span></div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal right">
+        <div class="sec-title text-start mb-4">
+          <span class="sub">Our Story</span>
+          <h2>Welcome to The Oven House</h2>
+          <div class="ornament"><i class="bi bi-heart-fill"></i></div>
+        </div>
+        <p>The Oven House began with a simple love for baking and the joy of seeing people smile over something sweet. What started as treats for family and friends grew into a little home bakery that now bakes for celebrations all around town.</p>
+        <p>Every order is baked fresh, decorated by hand and packed with care, just like we would for our own family.</p>
+        <ul class="check-list">
+          <li>Baked fresh to order, never stored or frozen</li>
+          <li>Eggless options available on most of our menu</li>
+          <li>Personalised designs for every occasion</li>
+          <li>Premium chocolate, real butter and fresh cream</li>
+        </ul>
+        <div class="d-flex flex-wrap align-items-center gap-4">
+          <a href="about.html" class="btn-oven">Read More <i class="bi bi-arrow-right"></i></a>
+          <span class="signature">The Oven House</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MENU TEASER ========== -->
+<section class="section bg-cream-2">
+  <div class="container">
+    <div class="sec-title reveal">
+      <span class="sub">Fresh from the Oven</span>
+      <h2>Our Sweet Menu</h2>
+      <div class="ornament"><i class="bi bi-heart-fill"></i></div>
+      <p>A little taste of what comes out of our oven every day. Each one is made to order with love.</p>
+    </div>
+
+    <ul class="nav menu-tabs reveal" role="tablist">
+      <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-cakes" type="button" role="tab"><i class="bi bi-cake2"></i> Cakes</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-brownies" type="button" role="tab"><i class="bi bi-grid-3x3-gap"></i> Brownies</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-cookies" type="button" role="tab"><i class="bi bi-circle"></i> Cookies</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-desserts" type="button" role="tab"><i class="bi bi-cup-hot"></i> Cupcakes &amp; Desserts</button></li>
+    </ul>
+
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="tab-cakes" role="tabpanel">
+        <div class="row gx-4">
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&q=70" alt="Chocolate truffle cake"><div class="info"><div class="top"><h5>Chocolate Truffle Cake</h5><span class="dots"></span><span class="price">₹650</span></div><p>Moist chocolate sponge layered with silky dark ganache.</p><span class="tag">Bestseller</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=300&q=70" alt="Red velvet cake"><div class="info"><div class="top"><h5>Red Velvet Cake</h5><span class="dots"></span><span class="price">₹750</span></div><p>Velvety cocoa sponge with tangy cream cheese frosting.</p><span class="tag">Eggless available</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=300&q=70" alt="Fresh fruit cake"><div class="info"><div class="top"><h5>Fresh Fruit Cake</h5><span class="dots"></span><span class="price">₹700</span></div><p>Vanilla sponge, whipped cream and seasonal fresh fruits.</p><span class="tag">Eggless available</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=300&q=70" alt="Custom celebration cake"><div class="info"><div class="top"><h5>Custom Celebration Cake</h5><span class="dots"></span><span class="price">₹1200+</span></div><p>Your theme, your flavour, designed just for your big day.</p><span class="tag">Made to order</span></div></div></div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-brownies" role="tabpanel">
+        <div class="row gx-4">
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=300&q=70" alt="Classic fudge brownie"><div class="info"><div class="top"><h5>Classic Fudge Brownie</h5><span class="dots"></span><span class="price">₹90</span></div><p>Dense, gooey and loaded with dark chocolate.</p><span class="tag">Bestseller</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1612203985729-70726954388c?w=300&q=70" alt="Walnut brownie"><div class="info"><div class="top"><h5>Walnut Brownie</h5><span class="dots"></span><span class="price">₹110</span></div><p>Our fudge brownie with crunchy toasted walnuts.</p><span class="tag">Eggless available</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1607478900766-efe13248b125?w=300&q=70" alt="Nutella brownie"><div class="info"><div class="top"><h5>Nutella Swirl Brownie</h5><span class="dots"></span><span class="price">₹120</span></div><p>Rich brownie swirled with creamy hazelnut spread.</p><span class="tag">Bestseller</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=300&q=70" alt="Brownie box"><div class="info"><div class="top"><h5>Assorted Brownie Box (6)</h5><span class="dots"></span><span class="price">₹550</span></div><p>A gift box of six of our favourite flavours.</p><span class="tag">Perfect gift</span></div></div></div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-cookies" role="tabpanel">
+        <div class="row gx-4">
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=300&q=70" alt="Choco chip cookies"><div class="info"><div class="top"><h5>Choco Chip Cookies (6)</h5><span class="dots"></span><span class="price">₹250</span></div><p>Crisp edges, chewy centres and lots of chocolate chips.</p><span class="tag">Bestseller</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=300&q=70" alt="Butter cookies"><div class="info"><div class="top"><h5>Butter Cookies (12)</h5><span class="dots"></span><span class="price">₹220</span></div><p>Melt-in-the-mouth classic butter cookies.</p><span class="tag">Eggless available</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=300&q=70" alt="Double chocolate cookies"><div class="info"><div class="top"><h5>Double Chocolate Cookies (6)</h5><span class="dots"></span><span class="price">₹280</span></div><p>Cocoa dough packed with dark and milk chocolate.</p><span class="tag">Chocolate lovers</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1621236378699-8597faf6a176?w=300&q=70" alt="Oat cookies"><div class="info"><div class="top"><h5>Oats &amp; Raisin Cookies (6)</h5><span class="dots"></span><span class="price">₹240</span></div><p>Wholesome oats, plump raisins and a hint of cinnamon.</p><span class="tag">Eggless available</span></div></div></div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-desserts" role="tabpanel">
+        <div class="row gx-4">
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=300&q=70" alt="Cupcakes"><div class="info"><div class="top"><h5>Vanilla Cupcakes (6)</h5><span class="dots"></span><span class="price">₹360</span></div><p>Fluffy vanilla cupcakes with buttercream swirls.</p><span class="tag">Eggless available</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=300&q=70" alt="Chocolate cupcakes"><div class="info"><div class="top"><h5>Chocolate Cupcakes (6)</h5><span class="dots"></span><span class="price">₹390</span></div><p>Chocolate sponge topped with whipped ganache.</p><span class="tag">Bestseller</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&q=70" alt="Dessert jar"><div class="info"><div class="top"><h5>Dessert Jars</h5><span class="dots"></span><span class="price">₹180</span></div><p>Layers of sponge, cream and sauce in a cute jar.</p><span class="tag">New</span></div></div></div>
+          <div class="col-lg-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=300&q=70" alt="Cheesecake"><div class="info"><div class="top"><h5>Baked Cheesecake</h5><span class="dots"></span><span class="price">₹220</span></div><p>Creamy baked cheesecake on a buttery biscuit base.</p><span class="tag">Per slice</span></div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4 reveal"><a href="menu.html" class="btn-oven">View Full Menu <i class="bi bi-arrow-right"></i></a></div>
+  </div>
+</section>
+
+<!-- ========== COUNTERS ========== -->
+<section class="parallax section" style="background-image:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1920&q=70')">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-6 col-lg-3 reveal d-1"><div class="counter-box"><i class="bi bi-emoji-heart-eyes"></i><div class="num" data-count="1500" data-suffix="+">0</div><div class="label">Happy Customers</div></div></div>
+      <div class="col-6 col-lg-3 reveal d-2"><div class="counter-box"><i class="bi bi-cake2"></i><div class="num" data-count="2000" data-suffix="+">0</div><div class="label">Cakes Baked</div></div></div>
+      <div class="col-6 col-lg-3 reveal d-3"><div class="counter-box"><i class="bi bi-palette"></i><div class="num" data-count="40" data-suffix="+">0</div><div class="label">Flavours</div></div></div>
+      <div class="col-6 col-lg-3 reveal d-4"><div class="counter-box"><i class="bi bi-heart"></i><div class="num" data-count="100" data-suffix="%">0</div><div class="label">Baked with Love</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BEST SELLERS ========== -->
+<section class="section">
+  <div class="container">
+    <div class="sec-title reveal">
+      <span class="sub">Customer Favourites</span>
+      <h2>Our Best Sellers</h2>
+      <div class="ornament"><i class="bi bi-heart-fill"></i></div>
+      <p>The treats our customers keep coming back for, again and again.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal d-1">
+        <div class="product-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700&q=75" alt="Chocolate truffle cake"><span class="ribbon">Bestseller</span></div>
+          <div class="body">
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <h4>Chocolate Truffle Cake</h4>
+            <p>Our signature cake with layers of rich ganache and a glossy chocolate drip.</p>
+            <div class="price">₹650 <small style="font-size:.9rem;color:var(--muted);font-weight:400">/ 500g</small></div>
+            <div><a href="contact.html#order" class="btn-oven"><i class="bi bi-bag-heart"></i> Order</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal d-2">
+        <div class="product-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700&q=75" alt="Fudge brownies"><span class="ribbon">Most Loved</span></div>
+          <div class="body">
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <h4>Fudgy Brownie Box</h4>
+            <p>Six gooey brownies in assorted flavours. The perfect sweet gift.</p>
+            <div class="price">₹550 <del>₹620</del></div>
+            <div><a href="contact.html#order" class="btn-oven"><i class="bi bi-bag-heart"></i> Order</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mx-md-auto reveal d-3">
+        <div class="product-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&q=75" alt="Choco chip cookies"><span class="ribbon">Fresh Today</span></div>
+          <div class="body">
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+            <h4>Choco Chip Cookies</h4>
+            <p>Golden, chewy and loaded with chocolate. Best enjoyed with milk.</p>
+            <div class="price">₹250 <small style="font-size:.9rem;color:var(--muted);font-weight:400">/ 6 pcs</small></div>
+            <div><a href="contact.html#order" class="btn-oven"><i class="bi bi-bag-heart"></i> Order</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SPECIAL OFFER ========== -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="offer-wrap reveal zoom">
+      <div class="row g-0">
+        <div class="col-lg-6"><div class="offer-img" style="background-image:url('https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=1000&q=75')"></div></div>
+        <div class="col-lg-6">
+          <div class="offer-body">
+            <span class="script" style="font-size:2.4rem;color:var(--gold)">Weekend Special</span>
+            <h2>Celebration Combo</h2>
+            <p>A 1 kg cake of your choice plus a box of 6 fudgy brownies, perfect for parties and get-togethers.</p>
+            <div class="big-price">₹1,499 <del style="font-size:1.4rem;color:#a58e7c;font-weight:400">₹1,750</del></div>
+            <div class="countdown" data-days="3">
+              <div><b class="cd-d">00</b><span>Days</span></div>
+              <div><b class="cd-h">00</b><span>Hours</span></div>
+              <div><b class="cd-m">00</b><span>Mins</span></div>
+              <div><b class="cd-s">00</b><span>Secs</span></div>
+            </div>
+            <a href="contact.html#order" class="btn-oven"><i class="bi bi-gift"></i> Grab the Offer</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section class="section bg-cream-2 overflow-hidden">
+  <i class="bi bi-chat-heart deco" style="top:15%;left:6%"></i>
+  <i class="bi bi-star deco" style="bottom:12%;right:6%;animation-delay:2s"></i>
+  <div class="container">
+    <div class="sec-title reveal">
+      <span class="sub">Sweet Words</span>
+      <h2>What Our Customers Say</h2>
+      <div class="ornament"><i class="bi bi-heart-fill"></i></div>
+    </div>
+    <div id="testiCarousel" class="carousel slide testi-carousel reveal" data-bs-ride="carousel" data-bs-interval="5500">
+      <div class="carousel-inner pt-4">
+        <div class="carousel-item active">
+          <div class="testi-card"><div class="quote"><i class="bi bi-quote"></i></div>
+            <p>"The chocolate truffle cake was the star of my daughter's birthday. Moist, rich and so beautifully decorated. Everyone asked where we ordered from!"</p>
+            <img class="avatar" src="https://i.pravatar.cc/150?img=47" alt="Customer"><h5>Priya S.</h5><small>Birthday Cake</small>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testi-card"><div class="quote"><i class="bi bi-quote"></i></div>
+            <p>"Best brownies I've ever had, gooey in the middle exactly how they should be. The brownie box made the perfect gift for my team."</p>
+            <img class="avatar" src="https://i.pravatar.cc/150?img=12" alt="Customer"><h5>Rahul M.</h5><small>Brownie Box</small>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testi-card"><div class="quote"><i class="bi bi-quote"></i></div>
+            <p>"You can truly taste the homemade love. Our anniversary cake looked exactly like the design we asked for and tasted even better."</p>
+            <img class="avatar" src="https://i.pravatar.cc/150?img=32" alt="Customer"><h5>Ananya &amp; Karan</h5><small>Anniversary Cake</small>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#testiCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Review 1"></button>
+        <button type="button" data-bs-target="#testiCarousel" data-bs-slide-to="1" aria-label="Review 2"></button>
+        <button type="button" data-bs-target="#testiCarousel" data-bs-slide-to="2" aria-label="Review 3"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ORDER FORM ========== -->
+<section class="parallax section" id="order" style="background-image:url('https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1920&q=70')">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal left">
+        <div class="sec-title text-start mb-4">
+          <span class="sub">Place an Order</span>
+          <h2 style="color:#fff">Let's Bake Something Special</h2>
+          <div class="ornament"><i class="bi bi-heart-fill"></i></div>
+          <p>Share a few details and we'll get back to you to confirm flavours, design and delivery. Custom cakes need at least 48 hours' notice.</p>
+        </div>
+        <ul class="check-list" style="color:#e3d2c4">
+          <li>Personalised message &amp; toppers</li>
+          <li>Eggless options on request</li>
+          <li>Delivery or pickup, as you prefer</li>
+        </ul>
+      </div>
+      <div class="col-lg-7 reveal right">
+        <form class="form-oven js-order" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="o-name">Your Name</label><input id="o-name" name="Name" type="text" class="form-control" placeholder="Full name" required></div>
+            <div class="col-md-6"><label for="o-phone">Phone</label><input id="o-phone" name="Phone" type="tel" class="form-control" placeholder="Your phone number" required></div>
+            <div class="col-md-6"><label for="o-date">Required Date</label><input id="o-date" name="Date" type="date" class="form-control" required></div>
+            <div class="col-md-6"><label for="o-item">What would you like?</label>
+              <select id="o-item" name="Item" class="form-select" required>
+                <option value="">Choose an item</option>
+                <option>Custom Celebration Cake</option>
+                <option>Chocolate Truffle Cake</option>
+                <option>Red Velvet Cake</option>
+                <option>Brownie Box</option>
+                <option>Cookies</option>
+                <option>Cupcakes</option>
+                <option>Dessert Jars</option>
+              </select></div>
+            <div class="col-md-6"><label for="o-occ">Occasion</label>
+              <select id="o-occ" name="Occasion" class="form-select">
+                <option value="">Select occasion</option>
+                <option>Birthday</option><option>Anniversary</option><option>Baby Shower</option><option>Wedding</option><option>Festival / Gift</option><option>Just Because</option>
+              </select></div>
+            <div class="col-md-6"><label for="o-egg">Preference</label>
+              <select id="o-egg" name="Preference" class="form-select"><option>With Egg</option><option>Eggless</option></select></div>
+            <div class="col-12"><label for="o-msg">Message / Design Ideas</label><textarea id="o-msg" name="Message" rows="4" class="form-control" placeholder="Flavour, size, theme, message on cake..."></textarea></div>
+            <div class="col-12"><button type="submit" class="btn-oven"><i class="bi bi-send-heart"></i> Send Order Request</button></div>
+          </div>
+          <div class="form-success"><i class="bi bi-check-circle-fill"></i> Thank you! Your request has been received. We'll get in touch with you shortly.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BAKERS ========== -->
+<section class="section">
+  <div class="container">
+    <div class="sec-title reveal">
+      <span class="sub">The Hands Behind the Magic</span>
+      <h2>Meet Our Bakers</h2>
+      <div class="ornament"><i class="bi bi-heart-fill"></i></div>
+      <p>A small family team that puts heart into every bake.</p>
+    </div>
+    <div class="row g-5 justify-content-center">
+      <div class="col-lg-4 col-md-6 reveal d-1"><div class="team-card"><div class="photo"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=500&q=75" alt="Baker at work"></div><h4>Head Baker</h4><span>Cakes &amp; Creations</span></div></div>
+      <div class="col-lg-4 col-md-6 reveal d-2"><div class="team-card"><div class="photo"><img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=500&q=75" alt="Pastry decorating"></div><h4>Cake Artist</h4><span>Designs &amp; Decor</span></div></div>
+      <div class="col-lg-4 col-md-6 reveal d-3"><div class="team-card"><div class="photo"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=75" alt="Fresh bakes"></div><h4>Pastry Maker</h4><span>Cookies &amp; Brownies</span></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Instagram strip (use on every page, right before footer) -->
+<section class="insta-strip-wrap">
+  <div class="text-center py-5 bg-cream-2">
+    <span class="script text-caramel" style="font-size:2.2rem">Follow our sweet journey</span>
+    <h3 class="mb-0"><a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener" style="color:var(--choco)"><i class="bi bi-instagram"></i> @theovenhouse_</a></h3>
+  </div>
+  <div class="insta-strip">
+    <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=70" alt="Chocolate cake"></a>
+    <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=70" alt="Brownies"></a>
+    <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500&q=70" alt="Cookies"></a>
+    <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=500&q=70" alt="Cake slice"></a>
+    <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=500&q=70" alt="Cupcakes"></a>
+    <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=70" alt="Fresh bread"></a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="brand-lockup footer-brand mb-3"><img src="images/logo.png" alt="The Oven House" class="brand-badge"><span class="brand-text"><small>The</small><b>Oven House</b><em>Baked with Love</em></span></a>
+        <p>A little home bakery where every cake, brownie and cookie is baked in small batches with real ingredients and a whole lot of love – from our home to yours.</p>
+        <div class="social mt-3">
+          <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Quick Links</h5>
+        <ul class="links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Opening Hours</h5>
+        <ul class="hours">
+          <li><span>Mon</span><span>Closed</span></li>
+          <li><span>Tue – Fri</span><span>10am – 8pm</span></li>
+          <li><span>Sat – Sun</span><span>9am – 9pm</span></li>
+        </ul>
+        <p class="small mt-3 mb-0"><i class="bi bi-info-circle"></i> Custom cakes need 48 hrs advance order.</p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Sweet Updates</h5>
+        <p>Get new flavours & festive specials in your inbox.</p>
+        <form class="newsletter"><input type="email" placeholder="Your email" required aria-label="Email"><button type="submit"><i class="bi bi-send"></i></button></form>
+        <p class="mt-3 mb-0"><i class="bi bi-instagram text-caramel"></i> DM us on <a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener">Instagram</a> to order</p>
+      </div>
+    </div>
+  </div>
+  <div class="copy">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; <span class="js-year"></span> The Oven House. All rights reserved.</span>
+      <span>Baked with <i class="bi bi-heart-fill text-caramel"></i> from our home to yours.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+<a href="https://www.instagram.com/theovenhouse_/" target="_blank" rel="noopener" class="wa-float" style="background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)" aria-label="Message us on Instagram"><i class="bi bi-instagram"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
